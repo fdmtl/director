@@ -84,6 +84,32 @@ export const entries: EntryCreateParams[] = [
     ],
   },
   {
+    name: "floo",
+    title: "Floo",
+    description:
+      "Floo - build and run production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage, managed through MCP.",
+    isOfficial: true,
+    icon: "/assets/mcp.svg",
+    homepage: "https://getfloo.com/docs/guides/mcp",
+    transport: {
+      type: "http",
+      url: "https://api.getfloo.com/mcp",
+      headers: {
+        Authorization: "Bearer <floo-api-key>",
+      },
+    },
+    parameters: [
+      {
+        name: "floo-api-key",
+        description:
+          "Get an API key (FLOO_KEY) from [Floo](https://getfloo.com/docs/guides/mcp)",
+        type: "string",
+        password: true,
+        required: true,
+      },
+    ],
+  },
+  {
     name: "notion",
     title: "Notion",
     description:
