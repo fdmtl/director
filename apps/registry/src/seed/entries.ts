@@ -346,6 +346,20 @@ export const entries: EntryCreateParams[] = [
       },
     ],
   },
+  {
+    name: "healthvietnam",
+    title: "Health Vietnam",
+    description:
+      "Open-access read-only bilingual health directory, ICD-10 lookup, and WHO Asia-Pacific clinical calculators (no auth; informational only, do not send PHI).",
+    isOfficial: true,
+    icon: "/assets/mcp.svg",
+    homepage: "https://github.com/healthvietnam/healthvietnam.com",
+    transport: {
+      type: "http",
+      url: "https://healthvietnam.com/mcp",
+    },
+    parameters: [],
+  },
 ];
 
 // export const entries: EntryCreateParams[] = [
